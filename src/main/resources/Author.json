@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "title": "James Gosling",
+  "books": [
+    { "id": 1, "name": "Java Fundamentals" },
+    { "id": 2, "name": "JVM Internals" }
+  ]
+}
